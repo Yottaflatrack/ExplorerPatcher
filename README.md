@@ -177,3 +177,4 @@ redémarre, c'est terminé. Les réglages s'appliquent par écran et survivent a
 > SmartScreen : **Informations complémentaires → Exécuter quand même**.
 
 [⬆️ English](#top) · [Deutsch](#deutsch)
+ 
